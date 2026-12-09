@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estudos</title>
+<script>
+(function(){
+  var t=null;
+  try{t=localStorage.getItem('estudos-tema');}catch(e){}
+  if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+  document.documentElement.setAttribute('data-theme',t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet"><style>
+:root{--bg:#f5f4ed;--bg-2:#ebe9de;--fg:#141413;--muted:#6b675d;--line:#dedbcd;--accent:#9a5b12;
+--serif:"Newsreader",Georgia,serif;--mono:"Fira Code",ui-monospace,Menlo,Consolas,monospace;--r:6px;
+--grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+[data-theme="dark"]{--bg:#1a1a1a;--bg-2:#242422;--fg:#e8e5da;--muted:#9a968c;--line:#2f2e2a;--accent:#e3b778}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+[data-theme="light"]{color-scheme:light}[data-theme="dark"]{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;background-image:var(--grain);background-size:120px;opacity:.045}
+[data-theme="dark"] body::after{opacity:.06;filter:invert(1)}
+a{color:inherit;text-decoration-color:color-mix(in srgb,var(--fg) 28%,transparent);text-underline-offset:4px;text-decoration-thickness:1.5px;transition:color .25s,text-decoration-color .25s}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 56px}
+
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 -20px 28px;padding:16px 20px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:15px;font-weight:500;text-decoration:none}
+.brand svg{width:28px;height:28px;transition:transform .6s}.brand:hover svg{transform:rotate(40deg)}
+.top nav{display:flex;align-items:center;gap:22px;font-family:var(--mono);font-size:13px}
+.top nav a{color:var(--muted);text-decoration:none}.top nav a:hover{color:var(--fg)}
+#toggle{background:none;border:0;color:var(--muted);width:32px;height:32px;border-radius:var(--r);cursor:pointer;font-size:16px;transition:background .2s,color .2s}
+#toggle:hover{background:var(--bg-2);color:var(--fg)}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.box{border:1px solid var(--line);border-radius:var(--r)}
+.hero{padding:28px 28px 30px;margin-top:8px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-weight:500;font-size:clamp(32px,6vw,44px);line-height:1.1;letter-spacing:-.02em;margin:8px 0 14px}
+.grad{color:inherit}
+.hero p{max-width:none;text-wrap:pretty;color:var(--muted);margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 0}
+.pill{font-family:var(--mono);font-size:11.5px;line-height:1.5;padding:1px 9px;border-radius:4px;background:var(--bg-2);border:1px solid var(--line)}
+.label{margin:44px 0 16px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.card{position:relative;display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:var(--r);border:1px solid var(--line);text-decoration:none;color:inherit;transition:background .3s,border-color .3s}
+.card:hover{background:color-mix(in srgb,var(--bg-2) 70%,transparent);border-color:var(--accent);color:inherit}
+.icon{width:34px;height:34px;border-radius:var(--r);display:grid;place-items:center;color:var(--accent);border:1px solid var(--line);background:var(--bg-2)}
+.icon svg{width:18px;height:18px}
+.card h2{margin:0;font-size:23px;font-weight:500;line-height:1.2;letter-spacing:-.01em}
+.card:hover h2{color:var(--accent)}
+.card p{margin:0;color:var(--muted);font-size:16px;line-height:1.5;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:var(--mono);font-size:11.5px;line-height:1.5;padding:1px 9px;border-radius:4px;background:var(--bg-2);border:1px solid var(--line)}
+.foot{display:flex;align-items:center;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)}
+.go{display:inline-flex;align-items:center;gap:6px;color:var(--fg)}
+.go svg{width:14px;height:14px;transition:transform .3s}
+.card:hover .go svg{transform:translateX(4px)}
+.card:hover .go{color:var(--accent)}
+.how{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{padding:14px 16px;border:1px dashed var(--line);border-radius:var(--r);color:var(--muted);font-size:16px}
+.step b{display:block;color:var(--fg);font-weight:500;margin-bottom:2px}
+::selection{background:color-mix(in srgb,var(--accent) 38%,transparent);color:inherit}
+@media (max-width:560px){body{font-size:18px}.hero{padding:22px}}
+@keyframes subir{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero{animation:subir .5s ease both}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2064%2064"%3E%3Cdefs%3E%3ClinearGradient%20id="b"%20x1="0"%20y1="0"%20x2="1"%20y2="1"%3E%3Cstop%20offset="0"%20stop-color="%232a2926"/%3E%3Cstop%20offset="1"%20stop-color="%23141413"/%3E%3C/linearGradient%3E%3ClinearGradient%20id="p"%20x1="0"%20y1="1"%20x2="1"%20y2="0"%3E%3Cstop%20offset="0"%20stop-color="%23b98445"/%3E%3Cstop%20offset="1"%20stop-color="%23e3b778"/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width="64"%20height="64"%20rx="16"%20fill="url%28%23b%29"/%3E%3Cpath%20d="M13%2047C25%2047%2021%2031%2032%2031S41%2018%2050%2017"%20fill="none"%20stroke="url%28%23p%29"%20stroke-width="2.6"%20stroke-linecap="round"/%3E%3Ccircle%20cx="13"%20cy="47"%20r="3.4"%20fill="%23b98445"/%3E%3Ccircle%20cx="32"%20cy="31"%20r="3.4"%20fill="%23e3b778"/%3E%3Ccircle%20cx="50"%20cy="17"%20r="6"%20fill="none"%20stroke="%23f5f4ed"%20stroke-width="2"/%3E%3Ccircle%20cx="50"%20cy="17"%20r="2"%20fill="%23f5f4ed"/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="lb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2926"/><stop offset="1" stop-color="#141413"/></linearGradient><linearGradient id="lp" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#b98445"/><stop offset="1" stop-color="#e3b778"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lb)"/><path d="M13 47C25 47 21 31 32 31S41 18 50 17" fill="none" stroke="url(#lp)" stroke-width="2.6" stroke-linecap="round"/><circle cx="13" cy="47" r="3.4" fill="#b98445"/><circle cx="32" cy="31" r="3.4" fill="#e3b778"/><circle cx="50" cy="17" r="6" fill="none" stroke="#f5f4ed" stroke-width="2"/><circle cx="50" cy="17" r="2" fill="#f5f4ed"/></svg> estudos</a>
+    <nav><button id="toggle" type="button" aria-label="Alternar tema claro e escuro">◐</button></nav>
+  </header>
+
+  <section class="hero box"><div class="eyebrow">Estudos</div>
+    <h1>Roteiros de leitura e estudo</h1>
+    <p>Trilhas de leitura, com papers, padrões e artigos em ordem sugerida, e ferramentas interativas para consultar enquanto estuda.</p>
+    <div class="meta">
+      <span class="pill">18 trilhas</span>
+      <span class="pill">2 ferramentas</span>
+      <span class="pill">Fontes em inglês e português</span>
+      <span class="pill">Pastas locais</span>
+    </div>
+  </section>
+
+  <div class="label">Trilhas</div>
+  <main class="grid">
+    <a class="card" href="Estudos%20IA/roteiro-leitura-ia-ciberseguranca.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg></div>
+      <h2>IA para quem vem de cibersegurança</h2>
+      <p>Mapa de papers de IA com base matemática e acréscimos de segurança, em ordem sugerida de leitura.</p>
+      <div class="tags"><span class="tag">IA</span><span class="tag">Papers</span><span class="tag">Matemática</span></div>
+      <div class="foot"><span>69 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+
+    <a class="card b" href="Estudos%20Dados%20de%20Seguran%C3%A7a/roteiro-leitura-metricas-seguranca.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+      <h2>Métricas, risco e estatística</h2>
+      <p>Medição de risco, EPSS, SSVC, tempo de correção com sobrevivência e comparação justa entre squads.</p>
+      <div class="tags"><span class="tag">Estatística</span><span class="tag">Vulnerabilidades</span><span class="tag">SLA</span></div>
+      <div class="foot"><span>6 fases · 51 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+
+    <a class="card c" href="Estudos%20Resposta%20a%20Incidentes/roteiro-leitura-resposta-incidentes.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4v6c0 5-3.8 8.5-9 10-5.2-1.5-9-5-9-10V6z"/><path d="M12 8v5M12 16.5v.01"/></svg></div>
+      <h2>Resposta a incidentes e pós-incidente</h2>
+      <p>Estrutura de resposta, evidências e logs, obrigações da ANPD e como transformar lições em mudança de processo.</p>
+      <div class="tags"><span class="tag">IR</span><span class="tag">Logs</span><span class="tag">Postmortem</span></div>
+      <div class="foot"><span>7 fases · 60 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+
+    <a class="card d" href="Estudos%20Sistemas%20Complexos/roteiro-leitura-sistemas-complexos.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="12" cy="12" r="2.4"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6.7 7l3.4 3.7M17.4 8.2l-3.6 2.7M10.2 13.6L7.4 17.4M13.9 13.5l2.7 3.1"/></svg></div>
+      <h2>Sistemas complexos (física)</h2>
+      <p>Caos, redes, criticalidade, emergência e cascatas de falha. A ligação com cibersegurança aparece só na última fase.</p>
+      <div class="tags"><span class="tag">Física</span><span class="tag">Redes</span><span class="tag">Caos</span></div>
+      <div class="foot"><span>7 fases · 34 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+
+    <a class="card f" href="Estudos%20Modelagem%20de%20Amea%C3%A7as/roteiro-leitura-modelagem-ameacas.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h2>Modelagem de ameaças</h2>
+      <p>STRIDE, árvores de ataque, PASTA, LINDDUN, CAPEC, FAIR e ferramentas, com papers sobre o que funciona na prática.</p>
+      <div class="tags"><span class="tag">STRIDE</span><span class="tag">CAPEC</span><span class="tag">FAIR</span></div>
+      <div class="foot"><span>8 fases · 64 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+
+    <a class="card g" href="Estudos%20Seguran%C3%A7a%20de%20Dados/roteiro-leitura-seguranca-dados.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3"/><rect x="15" y="15" width="6" height="5" rx="1"/><path d="M16.5 15v-1.5a1.5 1.5 0 013 0V15"/></svg></div>
+      <h2>Segurança de dados</h2>
+      <p>DLP, Zero Trust e SASE, DSPM, SaaS, arquitetura de dados, LGPD, PCI DSS e BACEN, insider threat e IA.</p>
+      <div class="tags"><span class="tag">DLP</span><span class="tag">Zero Trust</span><span class="tag">DSPM</span></div>
+      <div class="foot"><span>8 fases · 48 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card h" href="Estudos%20Pr%C3%A9-Mestrado/roteiro-leitura-pre-mestrado.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 7l7.4.2M7.5 8.2l3.3 7.6M16.7 9.2l-3.5 6.6"/></svg></div>
+      <h2>Pré-mestrado: IA + complexos + segurança</h2>
+      <p>Matemática, grafos e redes, ML em grafos e aplicação à segurança de software, com um caminho até a pergunta de pesquisa.</p>
+      <div class="tags"><span class="tag">Redes</span><span class="tag">GNN</span><span class="tag">Dependências</span></div>
+      <div class="foot"><span>5 fases · 27 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card j" href="Estudos%20Red%20Team/roteiro-leitura-red-team.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></div>
+      <h2>Red Team e segurança ofensiva</h2>
+      <p>Metodologia, emulação de adversário, C2, web/API/mobile, cloud e containers, red teaming de IA, setor financeiro na LatAm e relatórios.</p>
+      <div class="tags"><span class="tag">Red Team</span><span class="tag">Cloud</span><span class="tag">IA</span></div>
+      <div class="foot"><span>9 fases · 54 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card k" href="Estudos%20AI%20Security/roteiro-leitura-ai-security-llm.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h2>AI Security Engineer: LLMs e agentes</h2>
+      <p>OWASP LLM e Agentic Top 10, prompt injection, MCP, RAG, LangChain e LlamaIndex, CodeQL e Semgrep, PoCs e relatórios.</p>
+      <div class="tags"><span class="tag">LLM</span><span class="tag">MCP</span><span class="tag">RAG</span></div>
+      <div class="foot"><span>9 fases · 34 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+  <a class="card" href="Estudos%20DevSecOps/roteiro-leitura-devsecops.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7a5 5 0 1 0 0 10M7 17a5 5 0 1 0 0-10M8 12h8"/></svg></div>
+      <h2>DevSecOps: do pipeline à cadeia de suprimentos</h2>
+      <p>SSDF, CI/CD seguro, testes automatizados, SLSA, Sigstore, SBOM, contêineres, Kubernetes e maturidade (SAMM e DSOMM), com um projeto prático.</p>
+      <div class="tags"><span class="tag">DevSecOps</span><span class="tag">CI/CD</span><span class="tag">Supply chain</span></div>
+      <div class="foot"><span>8 fases · 56 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+  </main>
+
+  <div class="label">Fundamentos (40 conceitos para Jr. Security Engineer)</div>
+  <div class="grid">
+    <a class="card l" href="Estudos%20Fundamentos%20de%20Seguran%C3%A7a/roteiro-leitura-fund-1-sistemas.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+      <h2>Guia 1 · Sistemas e fundamentos</h2>
+      <p>Redes (TCP, TLS, DNS), SO e permissões, processos e isolamento, criptografia, modelagem de ameaças, princípios de design, CIA, STRIDE e kill chain.</p>
+      <div class="tags"><span class="tag">Redes</span><span class="tag">SO</span><span class="tag">Cripto</span></div>
+      <div class="foot"><span>4 fases · 28 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card m" href="Estudos%20Fundamentos%20de%20Seguran%C3%A7a/roteiro-leitura-fund-2-web-api.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div>
+      <h2>Guia 2 · Segurança de web e API</h2>
+      <p>XSS, SQLi, CSRF, SSRF, IDOR, validação e codificação, sessões e cookies, OAuth2 e JWT, BOLA, rate limiting, upload e desserialização.</p>
+      <div class="tags"><span class="tag">OWASP</span><span class="tag">API</span><span class="tag">Sessões</span></div>
+      <div class="foot"><span>4 fases · 30 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card n" href="Estudos%20Fundamentos%20de%20Seguran%C3%A7a/roteiro-leitura-fund-3-identidade.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></div>
+      <h2>Guia 3 · Identidade, acesso e segredos</h2>
+      <p>MFA e passkeys, senhas, SSO, RBAC e ABAC, contas de serviço, privilégio mínimo e JIT, cofres e rotação de chaves, delegação e sequestro de sessão.</p>
+      <div class="tags"><span class="tag">IAM</span><span class="tag">MFA</span><span class="tag">Segredos</span></div>
+      <div class="foot"><span>4 fases · 33 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card o" href="Estudos%20Fundamentos%20de%20Seguran%C3%A7a/roteiro-leitura-fund-4-cloud.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 010-8 5 5 0 019.6-1A4.5 4.5 0 0117 18z"/></svg></div>
+      <h2>Guia 4 · Cloud e infraestrutura</h2>
+      <p>VPC e segmentação, firewalls e WAF, storage, containers e Kubernetes, IaC e policy as code, gestão de vulnerabilidades, EDR e baselines.</p>
+      <div class="tags"><span class="tag">Cloud</span><span class="tag">K8s</span><span class="tag">IaC</span></div>
+      <div class="foot"><span>5 fases · 33 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card p" href="Estudos%20Fundamentos%20de%20Seguran%C3%A7a/roteiro-leitura-fund-5-deteccao-entrega.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg></div>
+      <h2>Guia 5 · Detecção, resposta e entrega segura</h2>
+      <p>Fontes de log, engenharia de detecção, ciclo de IR, triagem, forense, code review, SAST/DAST/SCA no CI e automação. Inclui o ângulo de código gerado por IA.</p>
+      <div class="tags"><span class="tag">Detecção</span><span class="tag">CI</span><span class="tag">Forense</span></div>
+      <div class="foot"><span>4 fases · 34 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+  </div>
+
+  <div class="label">Projetos de escrita</div>
+  <div class="grid">
+    <a class="card s" href="Estudos%20Poesia%20e%20M%C3%A9trica/roteiro-leitura-poesia-metrica.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h10M4 17h13"/></svg></div>
+      <h2>Poesia e métrica do zero</h2>
+      <p>Verso, estrofe, rima e ritmo; escansão em português e em inglês; verso livre e prática. Base geral antes de aplicar em Blake.</p>
+      <div class="tags"><span class="tag">Poesia</span><span class="tag">Métrica</span><span class="tag">PT · EN</span></div>
+      <div class="foot"><span>7 fases · 40 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card q" href="Estudos%20Blake%20e%20Matem%C3%A1tica/roteiro-leitura-blake-matematica.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3z"/><circle cx="12" cy="14" r="2.5"/></svg></div>
+      <h2>William Blake e a matemática</h2>
+      <p>Corpus, estatística e métrica, geometria e Newton, autossimilaridade, grafos e entropia.</p>
+      <div class="tags"><span class="tag">Blake</span><span class="tag">Python</span></div>
+      <div class="foot"><span>6 fases · 49 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+
+    <a class="card r" href="Estudos%20Blake%20e%20Matem%C3%A1tica/roteiro-leitura-blake-pre-requisitos.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-7"/></svg></div>
+      <h2>Pré-requisitos para estudar Blake com dados</h2>
+      <p>O que aprender e o que pular: Poesia e métrica, estatística dirigida, NLP, grafos, informação e geometria, em cerca de 9 semanas e com autoteste.</p>
+      <div class="tags"><span class="tag">Poesia</span><span class="tag">Estatística</span><span class="tag">NLP</span></div>
+      <div class="foot"><span>8 fases · 35 links</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>  </div>
+
+  <div class="label">Ferramentas</div>
+  <div class="grid">
+    <a class="card e" href="MITRE-ATTACK-Local/index.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="4.5" height="16" rx="1"/><rect x="9.75" y="4" width="4.5" height="10" rx="1"/><rect x="16.5" y="4" width="4.5" height="13" rx="1"/></svg></div>
+      <h2>MITRE ATT&amp;CK (simulador local)</h2>
+      <p>Matriz Enterprise completa para navegar offline: táticas, técnicas, grupos e detecções. Apoia a Fase 4 do roteiro de incidentes.</p>
+      <div class="tags"><span class="tag">ATT&amp;CK</span><span class="tag">TTPs</span><span class="tag">Ferramenta</span></div>
+      <div class="foot"><span>Ferramenta local</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+    <a class="card i" href="NIST-IR-Fluxo/index.html">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></svg></div>
+      <h2>Fluxo de resposta a incidentes (NIST)</h2>
+      <p>As 6 funções do CSF 2.0 aplicadas à resposta a incidentes, com categorias e subcategorias da SP 800-61r3. Apoia o roteiro de incidentes.</p>
+      <div class="tags"><span class="tag">NIST 800-61r3</span><span class="tag">CSF 2.0</span><span class="tag">Ferramenta</span></div>
+      <div class="foot"><span>Interativo</span><span class="go">Abrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+    </a>
+  </div>
+
+</div>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('toggle');
+  btn.addEventListener('click',function(){var n=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('estudos-tema',n);}catch(e){}});
+})();
+</script>
+</body>
+</html>

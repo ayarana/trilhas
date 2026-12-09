@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trilha BCC · IME-USP · Estudos</title>
+<script>(function(){var t=null;try{t=localStorage.getItem('estudos-tema');}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);})();</script>
+<style>
+:root{--c1:#14b8a6;--c2:#6366f1;--bg:#f6f7fb;--surface:#fff;--text:#161a2b;--muted:#5b6279;--border:#e2e5f0;--chip:#eef0fa;--shadow:0 1px 2px rgba(20,24,50,.05),0 8px 24px rgba(20,24,50,.06);--ring:rgba(99,102,241,.45);--ok:#16a34a}
+[data-theme="dark"]{--bg:#0b0d17;--surface:#141829;--text:#eceefb;--muted:#99a0bd;--border:#242a44;--chip:#1c2140;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);--ring:rgba(129,140,248,.55);--ok:#4ade80}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+[data-theme="light"]{color-scheme:light}[data-theme="dark"]{color-scheme:dark}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg);line-height:1.55}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(55rem 26rem at 8% -8%,color-mix(in srgb,var(--c1) 18%,transparent),transparent 60%),radial-gradient(45rem 24rem at 100% 0,color-mix(in srgb,var(--c2) 14%,transparent),transparent 60%)}
+a{color:var(--c2)}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+header{max-width:1000px;margin:0 auto;padding:2rem 1.25rem 1rem}
+h1{margin:0 0 .25rem;font-size:clamp(1.5rem,4vw,2.1rem);background:linear-gradient(90deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin:0}
+.top{display:flex;gap:.75rem;align-items:flex-start;justify-content:space-between}
+button.theme,button.ghost{font:inherit;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:.6rem;padding:.4rem .75rem;cursor:pointer}
+.bar{margin:1rem 0 .25rem;height:.6rem;background:var(--chip);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--c1),var(--c2));transition:width .3s}
+.stat{font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+main{max-width:1000px;margin:0 auto;padding:0 1.25rem 3rem}
+.note{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--c1);border-radius:.7rem;padding:.8rem 1rem;margin:1rem 0;font-size:.9rem;box-shadow:var(--shadow)}
+nav.sems{display:flex;gap:.4rem;flex-wrap:wrap;margin:1rem 0}
+nav.sems a{text-decoration:none;font-size:.85rem;background:var(--chip);color:var(--text);padding:.25rem .7rem;border-radius:99px;border:1px solid var(--border)}
+h2{margin:2rem 0 .6rem;font-size:1.25rem;display:flex;align-items:center;gap:.6rem}
+h2 small{font-weight:400;color:var(--muted);font-size:.8rem}
+details.c{background:var(--surface);border:1px solid var(--border);border-radius:.8rem;margin:.55rem 0;box-shadow:var(--shadow)}
+details.c>summary{cursor:pointer;list-style:none;padding:.8rem 1rem;display:flex;gap:.7rem;align-items:center}
+details.c>summary::-webkit-details-marker{display:none}
+.cod{font-family:ui-monospace,Consolas,monospace;font-size:.78rem;background:var(--chip);padding:.15rem .45rem;border-radius:.4rem}
+.nm{font-weight:600;flex:1}
+.cr{font-size:.75rem;color:var(--muted);white-space:nowrap}
+.pg{font-size:.78rem;color:var(--muted);min-width:3.2rem;text-align:right}
+details.c.done .pg{color:var(--ok);font-weight:600}
+.body{padding:0 1rem 1rem;border-top:1px solid var(--border)}
+.body h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:1rem 0 .35rem}
+.body p{margin:.2rem 0;font-size:.92rem}
+ul.refs{margin:.2rem 0;padding-left:1.2rem;font-size:.9rem}
+ul.refs li{margin:.15rem 0}
+.tag{font-size:.68rem;background:var(--chip);border-radius:.3rem;padding:0 .35rem;margin-right:.3rem;color:var(--muted)}
+label.t{display:flex;gap:.55rem;align-items:flex-start;padding:.2rem 0;font-size:.92rem;cursor:pointer}
+label.t input{margin-top:.3rem;accent-color:var(--c2)}
+label.t input:checked+span{color:var(--muted);text-decoration:line-through}
+footer{max-width:1000px;margin:0 auto;padding:0 1.25rem 3rem;color:var(--muted);font-size:.82rem}
+@media(max-width:560px){.cr{display:none}}
+</style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns="http://www.w3.org/2000/svg"%20viewBox="0%200%2064%2064"%3E%3Cdefs%3E%3ClinearGradient%20id="b"%20x1="0"%20y1="0"%20x2="1"%20y2="1"%3E%3Cstop%20offset="0"%20stop-color="%232a2926"/%3E%3Cstop%20offset="1"%20stop-color="%23141413"/%3E%3C/linearGradient%3E%3ClinearGradient%20id="p"%20x1="0"%20y1="1"%20x2="1"%20y2="0"%3E%3Cstop%20offset="0"%20stop-color="%23b98445"/%3E%3Cstop%20offset="1"%20stop-color="%23e3b778"/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width="64"%20height="64"%20rx="16"%20fill="url%28%23b%29"/%3E%3Cpath%20d="M13%2047C25%2047%2021%2031%2032%2031S41%2018%2050%2017"%20fill="none"%20stroke="url%28%23p%29"%20stroke-width="2.6"%20stroke-linecap="round"/%3E%3Ccircle%20cx="13"%20cy="47"%20r="3.4"%20fill="%23b98445"/%3E%3Ccircle%20cx="32"%20cy="31"%20r="3.4"%20fill="%23e3b778"/%3E%3Ccircle%20cx="50"%20cy="17"%20r="6"%20fill="none"%20stroke="%23f5f4ed"%20stroke-width="2"/%3E%3Ccircle%20cx="50"%20cy="17"%20r="2"%20fill="%23f5f4ed"/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet"><style id="blog-theme">
+:root,:root[data-theme=light]{--bg:#f5f4ed;--surface:#f5f4ed;--text:#141413;--muted:#6b675d;--border:#dedbcd;--chip:#ebe9de;--shadow:none;--ring:#9a5b12;--c1:#9a5b12;--c2:#9a5b12}
+:root[data-theme=dark]{--bg:#1a1a1a;--surface:#1a1a1a;--text:#e8e5da;--muted:#9a968c;--border:#2f2e2a;--chip:#242422;--shadow:none;--ring:#e3b778;--c1:#e3b778;--c2:#e3b778}
+body{font-family:"Newsreader",Georgia,serif!important;font-size:18px}
+body::before{display:none!important}
+h1,.grad{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:var(--text)!important;font-weight:500!important;letter-spacing:-.02em}
+.eyebrow,.pill,.chip,.btn,.lk,.tag{font-family:"Fira Code",ui-monospace,Menlo,Consolas,monospace!important;letter-spacing:normal}
+.eyebrow{font-size:11px!important;letter-spacing:.16em!important;color:var(--c1)!important}
+.btn,.chip,.pill,.lk,.tag,button.theme,button.ghost{border-radius:6px!important;box-shadow:none!important}
+::selection{background:color-mix(in srgb,var(--c1) 38%,transparent);color:inherit}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:100;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");background-size:120px;opacity:.045}[data-theme=dark] body::after{opacity:.06;filter:invert(1)}
+</style>
+</head><body>
+<header>
+ <div class="top"><div><h1>Trilha BCC · IME-USP</h1><p class="sub">Bacharelado em Ciência da Computação (código 45-052). Mesma ementa e mesma bibliografia das disciplinas obrigatórias dos 4 primeiros semestres.</p></div>
+ <button class="theme" id="tema" aria-label="Alternar tema">Tema</button></div>
+ <div class="bar"><i id="barra"></i></div>
+ <div class="stat"><span id="stat">0 de 0 tarefas</span><button class="ghost" id="reset">Zerar progresso</button></div>
+</header>
+<main>
+ <div class="note"><b>Como foi montado.</b> Nomes, créditos e ordem vêm da grade do <a href="https://ime.usp.br/media/catalogo_graduacao_2025.pdf" target="_blank" rel="noopener">catálogo de graduação do IME 2025</a>. Ementas e bibliografia são as publicadas no Júpiter Web (link em cada disciplina). As <b>tarefas</b> são minha adaptação: o Júpiter não traz as listas de exercícios nem os EPs, que cada professor define a cada semestre. Para as listas reais, procure o e-Disciplinas ou a página da turma. Os semestres 5 a 8 são eletivas e TCC. Visão computacional e IA não são obrigatórias, e por isso estão num bloco de eletivas no fim.</div>
+ <nav class="sems" id="nav"></nav>
+ <div id="root"></div>
+</main>
+<footer>Fontes: catálogo IME-USP 2025 e Júpiter Web (uspdigital.usp.br/jupiterweb). Confira a grade vigente em ime.usp.br antes de se basear nela para matrícula.</footer>
+<script>
+var J='https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=';
+var S=[
+{n:'1º semestre',d:[
+{c:'MAC0105',n:'Fundamentos de Matemática para a Computação',cr:'4+0',em:'Leitura e escrita matemática, lógica e conjuntos, demonstrações, indução finita, sequências, recorrências e contagem, teoria dos números, funções, relações e ordens, conjuntos infinitos.',
+ b:['A. Hefez, Aritmética, SBM, 2013.','L. Lovász, J. Pelikán, K. Vesztergombi, Matemática Discreta, SBM, 2006.','D.J. Velleman, How to Prove It, 2nd ed., Cambridge, 2006.'],
+ x:['K. Houston, How to Think Like a Mathematician, Cambridge, 2009.'],
+ t:['Demonstrações: direta, contraposição e absurdo (Velleman, cap. 3)','Indução finita: 10 exercícios','Contagem e recorrências (Lovász)','Teoria dos números: divisibilidade, mdc, congruências (Hefez)','Funções, relações e ordens','Conjuntos infinitos: enumerabilidade e diagonal de Cantor','Simulado: prova com consulta ao material']},
+{c:'MAC0110',n:'Introdução à Computação',cr:'4+0',em:'História da computação, organização e funcionamento de computadores e programas, primeiros programas.',
+ b:['C.H. Morimoto, J.C. de Pina, Introdução à Computação com Python: um curso interativo (IME-USP, 2017).|https://panda.ime.usp.br/panda/static/cc110/index.html','F. Kon et al., Introdução à Ciência da Computação com Java e Orientação a Objetos.|https://ccsl.ime.usp.br/intro-java-cc','C.H. Morimoto, R.F. Hashimoto, Introdução à Ciência da Computação em C (IME-USP, 2012).|https://www.ime.usp.br/~hitoshi/introducao/'],
+ x:['F. Kon, Introdução à Ciência da Computação com Python (Coursera).|https://www.coursera.org/learn/ciencia-computacao-python-conceitos','Projeto MAC Multimídia.|http://www.ime.usp.br/~macmulti','Sedgewick, Wayne, Computer Science: An Interdisciplinary Approach, 2016.','Kernighan, Ritchie, A Linguagem de Programação C, Campus, 1990.'],
+ t:['Variáveis, tipos e expressões','Condicionais e laços','Funções','Listas e matrizes','Strings e arquivos','Resolver 15 exercícios do curso interativo (panda)','EP: um programa de ~100 linhas do zero']},
+{c:'MAC0329',n:'Álgebra Booleana e Aplicações no Projeto de Arquitetura de Computadores',cr:'4+0',em:'Representação numérica, funções e circuitos lógicos, álgebra booleana, circuitos combinacionais e sequenciais, noções de organização de computadores.',
+ b:['Notas de aula de MAC0329 (IME-USP, online).','F.J. Hill, G.R. Peterson, Introduction to Switching Theory and Logical Design, 3rd ed., Wiley, 1981.','T.L. Floyd, Sistemas digitais: fundamentos e aplicações, 9ª ed., Bookman, 2007.','K.A. Ross, C.R.B. Wright, Discrete Mathematics, Prentice Hall, 1992.','V.P. Nelson et al., Digital Logic Circuit Analysis and Design, Prentice Hall, 1995.'],
+ x:['L. Gonick, Introdução ilustrada à computação, Harbra, 1984.'],
+ t:['Sistemas de numeração e conversões','Álgebra booleana e simplificação','Mapas de Karnaugh','Circuitos combinacionais (somadores, mux)','Circuitos sequenciais (flip-flops, contadores)','Simular um circuito em software','Simulado de prova']},
+{c:'MAT2453',n:'Cálculo Diferencial e Integral I',cr:'6+0',em:'Funções trigonométricas e exponenciais, limites, derivadas e aplicações, máximos e mínimos, técnicas de integração, fórmula de Taylor.',
+ b:['J. Stewart, Cálculo, vol. I, 6ª ed., Cengage, 2010.','H. Guidorizzi, Um Curso de Cálculo, vol. I, LTC, 5ª ed., 2001.'],x:[],
+ t:['Limites e continuidade','Derivadas e regras de derivação','Aplicações: otimização e gráficos','Integral definida e Teorema Fundamental','Técnicas de integração','Fórmula de Taylor','Lista de problemas por capítulo (Stewart)']},
+{c:'MAT0112',n:'Vetores e Geometria',cr:'4+0',em:'Vetores, geometria analítica no plano e no espaço.',
+ b:['P. Boulos, I. Camargo, Geometria Analítica: um tratamento vetorial, 2ª ed., McGraw-Hill, 1987.','Caroli, Callioli, Feitosa, Matrizes, Vetores e Geometria Analítica, caps. 1 a 5.','W.M. Oliva, Vetores e Geometria, Blücher-EDUSP, 1971.'],x:[],
+ t:['Operações com vetores, produto escalar, vetorial e misto','Retas e planos','Distâncias e ângulos','Cônicas e quádricas','Lista de exercícios (Boulos)']},
+{c:'MAC0101',n:'Integração na Universidade e na Profissão',cr:'2+0',em:'Palestras sobre o curso, a carreira em computação e a USP.',b:[],x:[],t:['Assistir a uma palestra ou ler sobre as áreas do curso']}
+]},
+{n:'2º semestre',d:[
+{c:'MAC0121',n:'Algoritmos e Estruturas de Dados I',cr:'4+0',em:'Correção e desempenho de algoritmos, TADs, vetores e matrizes, alocação dinâmica, apontadores, listas ligadas, árvores binárias, pilhas e filas, filas de prioridade, recursão, ordenação, texto, tabelas de símbolos elementares.',
+ b:['P. Feofiloff, Algoritmos em Linguagem C, Elsevier, 2009. (versão online em ime.usp.br/~pf/algoritmos)','E.S. Roberts, Programming Abstractions in C, Addison-Wesley, 1997.','R. Sedgewick, Algorithms in C, 3rd ed., Parts 1-4, 1998.','R. Sedgewick, K. Wayne, Introduction to Programming in Java, 2008.','R. Sedgewick, K. Wayne, Algorithms, 4th ed., 2011.'],x:[],
+ t:['Vetores, strings e alocação dinâmica','Apontadores e listas ligadas','Pilhas e filas (vetor e lista)','Recursão','Ordenação: quicksort, mergesort, heapsort, radixsort','Filas de prioridade com heap','Árvores binárias de busca','EP: implementar uma tabela de símbolos e medir tempo']},
+{c:'MAC0216',n:'Técnicas de Programação I',cr:'4+2',em:'Arquitetura de computadores, linguagem de montagem, Shell scripts, compilação, bibliotecas estáticas e dinâmicas, teste e depuração, controle de versão.',
+ b:[],x:[],bn:'O Júpiter não lista bibliografia para esta disciplina; ela segue o material de cada turma.',
+ t:['Assembly: um programa simples à mão','Shell scripts','Make e compilação separada','Bibliotecas estáticas e dinâmicas','Depuração com gdb e testes','Git: branches, merge e histórico','Projeto: pequeno programa em C com Makefile e testes']},
+{c:'MAC0239',n:'Introdução à Lógica e Verificação de Programas',cr:'4+0',em:'Lógica proposicional e de predicados aplicada à especificação e verificação de programas.',
+ b:['D. Gries, The Science of Programming, Springer, 1981.','F.S.C. da Silva, M. Finger, A.C.V. de Melo, Lógica para Computação, Cengage, 2006.','M. Huth, M. Ryan, Logic in Computer Science, 2nd ed., Cambridge, 2004.'],x:[],
+ t:['Lógica proposicional e dedução natural','Lógica de predicados','Triplas de Hoare','Invariantes de laço em 5 algoritmos simples','Terminação e variantes','Simulado de prova']},
+{c:'MAE0119',n:'Introdução à Probabilidade e à Estatística',cr:'6+0',em:'Estatística descritiva, probabilidade, variáveis aleatórias, aproximação normal, Teorema Central do Limite, estimação e testes de hipóteses.',
+ b:['W.O. Bussab, P.A. Morettin, Estatística Básica, 8ª ed., Saraiva, 2013.','M.N. Magalhães, A.C.P. de Lima, Noções de Probabilidade e Estatística, 7ª ed., Edusp, 2013.','G.E. Noether, Introdução à Estatística: uma abordagem não-paramétrica, 2ª ed., 1983.'],x:[],
+ t:['Estatística descritiva','Probabilidade e probabilidade condicional','Variáveis aleatórias e distribuições','Aproximação normal e TCL','Estimação pontual e por intervalo','Testes de hipóteses','Lista de exercícios (Bussab)']},
+{c:'MAT2454',n:'Cálculo Diferencial e Integral II',cr:'4+0',em:'Limites e derivadas de funções de várias variáveis, Teorema de Schwarz, Taylor, máximos e mínimos, multiplicadores de Lagrange.',
+ b:['H. Guidorizzi, Um Curso de Cálculo, vol. II, LTC.','J. Stewart, Cálculo, vol. II, 6ª ed., Cengage, 2010.'],x:[],
+ t:['Funções de várias variáveis, limites','Derivadas parciais e gradiente','Taylor em várias variáveis','Máximos e mínimos','Multiplicadores de Lagrange','Lista de problemas']},
+{c:'MAT0122',n:'Álgebra Linear I',cr:'4+0',em:'Matrizes, sistemas lineares, espaços vetoriais, transformações lineares, autovalores.',
+ b:['Callioli, Domingues, Costa, Álgebra Linear e Aplicações, Atual, 1977.','Campbell, An Introduction to Matrices, Vectors and Linear Programming, 1965.','Murdoch, Álgebra Linear, LTC, 1972.','Noble, Applied Linear Algebra, 1969.','M. Barone Jr., Álgebra Linear, 3ª ed., IME-USP, 1988.'],x:[],
+ t:['Sistemas lineares e escalonamento','Espaços vetoriais, base e dimensão','Transformações lineares','Determinantes','Autovalores e autovetores','Implementar eliminação de Gauss em código']}
+]},
+{n:'3º semestre',d:[
+{c:'MAC0323',n:'Algoritmos e Estruturas de Dados II',cr:'4+2',em:'TADs, árvores de busca balanceadas, hashing, grafos (busca em profundidade e largura), expressões regulares, busca de padrões, compressão.',
+ b:['T.H. Cormen et al., Introduction to Algorithms, 3rd ed. (Algoritmos, 3ª ed., Elsevier, 2013).','P. Morin, Open Data Structures, AU Press, 2013.','E.S. Roberts, Programming Abstractions in C, 1997.','R. Sedgewick, Algorithms in C, 3rd ed., 1998.','R. Sedgewick, K. Wayne, Algorithms, 4th ed., 2011.'],x:[],
+ t:['Árvores balanceadas (rubro-negras ou AVL)','Hashing','Grafos: representação, DFS e BFS','Expressões regulares e autômatos','Busca de padrões (KMP)','Compressão (Huffman)','EP: biblioteca de grafos com testes']},
+{c:'MAC0210',n:'Laboratório de Métodos Numéricos',cr:'4+0',em:'Computação científica, ponto flutuante, equações não lineares, interpolação, diferenciação e integração numérica.',
+ b:['U.M. Ascher, C. Greif, A First Course in Numerical Methods, SIAM, 2011.','M.L. Overton, Numerical Computing with IEEE Floating Point Arithmetic, SIAM, 2001.','A. Ralston, P. Rabinowitz, A First Course in Numerical Analysis, 2nd ed., Dover, 2012.'],x:[],
+ t:['Ponto flutuante IEEE 754 e erros','Raízes: bissecção, Newton e secante','Interpolação polinomial','Interpolação por partes (splines)','Diferenciação e integração numérica','Implementar cada método e comparar erro e custo']},
+{c:'MAC0209',n:'Modelagem e Simulação',cr:'4+0',em:'Método científico, medidas, modelagem determinística e estocástica de sistemas físicos, simulação computacional.',
+ b:['H.M. Nussenzveig, Curso de Física Básica, vol. 1 (Mecânica), 5ª ed., Blücher, 2013.','H.M. Nussenzveig, Curso de Física Básica, vol. 2 (Fluidos, Oscilações, Ondas, Calor), 5ª ed., 2013.'],
+ x:['R.L. Burden, J.D. Faires, Análise Numérica, 8ª ed., Cengage, 2015.','Gould, Tobochnik, Christian, An Introduction to Computer Simulation Methods, 3rd ed., 2006.','Shiflet, Shiflet, Introduction to Computational Science, 2nd ed., Princeton, 2014.','Serway, Jewett, Physics for Scientists and Engineers, 9th ed., 2013.'],
+ t:['Medir um experimento simples e ajustar um modelo','Simular movimento (queda com atrito)','Modelo estocástico (Monte Carlo)','Oscilações e ondas','Relatório curto: modelo, simulação, comparação']},
+{c:'MAT0236',n:'Funções Diferenciáveis e Séries',cr:'4+0',em:'Funções diferenciáveis de R^n em R^p, séries.',
+ b:['T.M. Apostol, Calculus, vol. II, 2nd ed., Wiley, 1969.','R. Buck, E.F. Buck, Advanced Calculus, 2nd ed., McGraw-Hill, 1965.','H.L. Guidorizzi, Um Curso de Cálculo, vol. 4, LTC, 1989.','Sydsaeter, Hammond, Mathematics for Economic Analysis, 1995.'],x:[],
+ t:['Diferenciabilidade em R^n','Regra da cadeia e Jacobiano','Teoremas da função inversa e implícita','Séries numéricas e de potências','Lista de exercícios']},
+{c:'MAC0102',n:'Caminhos no Bacharelado em Ciência da Computação',cr:'2+0',em:'Palestras sobre grupos de pesquisa, tópicos de pesquisa, história da computação e trilhas do curso.',b:[],x:[],t:['Escolher 2 trilhas de interesse e listar as eletivas de cada uma']},
+{c:'Optativa',n:'Estatística/Probabilidade (uma a escolher)',cr:'4-6',em:'Opções do catálogo: MAE0217 Estatística Descritiva, MAE0221 Probabilidade I, MAE0228 Noções de Probabilidade e Processos Estocásticos.',b:[],x:[],bn:'Consulte o Júpiter para a bibliografia da opção escolhida.',t:['Escolher a disciplina e puxar a bibliografia no Júpiter']}
+]},
+{n:'4º semestre',d:[
+{c:'MAC0338',n:'Análise de Algoritmos',cr:'4+0',em:'Correção e desempenho, análise amortizada, paradigmas de projeto, estudo de casos, introdução à complexidade computacional.',
+ b:['Cormen, Leiserson, Rivest, Stein, Introduction to Algorithms, 3rd ed. (Algoritmos, 3ª ed., Elsevier, 2013).','Dasgupta, Papadimitriou, Vazirani, Algorithms, McGraw-Hill, 2007.','Kleinberg, Tardos, Algorithm Design, Addison-Wesley, 2005.','D.E. Knuth, The Art of Computer Programming, vols. 1 e 3.'],x:[],
+ t:['Notação assintótica e recorrências','Divisão e conquista','Programação dinâmica','Algoritmos gulosos','Análise amortizada','P, NP e reduções','Lista de exercícios do CLRS por capítulo']},
+{c:'MAC0316',n:'Conceitos Fundamentais de Linguagens de Programação',cr:'4+0',em:'Paradigmas funcional, orientado a objetos e lógico; implementação em interpretadores; compilação vs interpretação; gerência de memória.',
+ b:['S. Kamin, Programming Languages: An Interpreter-Based Approach, Addison-Wesley, 1990.','H. Abelson, G.J. Sussman, Structure and Interpretation of Computer Programs, MIT Press, 1996.','R. Sethi, Programming Languages: Concepts and Constructs, Addison-Wesley, 1996.'],x:[],
+ t:['SICP caps. 1 e 2 (funcional)','Escrever um interpretador pequeno','Orientação a objetos','Programação lógica (Prolog)','Gerência de memória e coleta de lixo']},
+{c:'MAC0422',n:'Sistemas Operacionais',cr:'4+2',em:'História, processos, memória, arquivos e introdução a redes.',
+ b:['A.S. Tanenbaum, Sistemas Operacionais Modernos, Pearson, 2010.','Silberschatz, Galvin, Sistemas Operacionais: conceitos, Prentice-Hall, 2000.','Stevens, Fenner, Rudoff, UNIX Network Programming, vol. 1, Addison-Wesley, 2011.'],x:[],
+ t:['Processos e threads','Escalonamento','Sincronização: semáforos e monitores','Gerência de memória e paginação','Sistemas de arquivos','Sockets: cliente e servidor TCP','EP: escalonador ou shell simples em C']},
+{c:'Optativas',n:'Ciências, Humanidades e Eletiva I',cr:'—',em:'Uma optativa de Ciências (ex.: Física II, Bioquímica, Geologia), uma de Humanidades (ex.: Língua Portuguesa, Design) e a primeira eletiva de Computação.',b:[],x:[],bn:'Escolha conforme a lista do catálogo.',t:['Escolher as três optativas do semestre']}
+]},
+{n:'5º semestre em diante',d:[
+{c:'MAC0350',n:'Introdução ao Desenvolvimento de Sistemas de Software',cr:'4+2',em:'Princípios e técnicas de desenvolvimento, testes, persistência de dados, modelo entidade-relacionamento e relacional.',
+ b:['M.T. Valente, Engenharia de Software Moderna, 2020.|https://engsoftmoderna.info/','R. Elmasri, S.B. Navathe, Sistemas de Banco de Dados, 7ª ed., Pearson, 2019.','M. Aniche, Effective Software Testing, Manning, 2022.'],
+ x:['C.J. Date, Introdução a Sistemas de Bancos de Dados, 8ª ed., Campus, 2004.','C. Larman, Applying UML and Patterns, 2004.','Freeman et al., Head First Design Patterns, O’Reilly, 2004.','Fox, Patterson, Construindo Software como Serviço, 2015.'],
+ t:['Princípios e processo de desenvolvimento (Valente)','Modelagem ER e modelo relacional','SQL','Testes de unidade e de integração','Projeto: um sistema com banco de dados e testes']},
+{c:'Eletivas',n:'Eletivas de Computação (cerca de 12) e livres (cerca de 6)',cr:'—',em:'Do 5º ao 8º semestre cada estudante monta o próprio percurso. Exigência mínima do catálogo: 780 h de eletivas de Computação, 360 h de livres, 1 de Estatística, 1 de Ciências e 1 de Humanidades.',b:[],x:[],bn:'Use o MAC0102 e o catálogo para escolher trilhas.',t:['Fechar 4 eletivas de Computação do 5º semestre']},
+{c:'TCC',n:'Trabalho de Formatura Supervisionado (MAC0499 ou MAC0500)',cr:'0+16',em:'Trabalho de conclusão em 2 semestres (7º e 8º). O MAC0500 é a versão voltada à extensão. Também há 240 h de atividades complementares e 360 h de extensão no total do curso.',b:[],x:[],bn:'',t:['Escolher orientador e tema','Plano de trabalho','Entrega e apresentação']}
+]},
+{n:'Eletivas: compiladores e linguagens',d:[
+{c:'ACH2087',n:'Construção de Compiladores (oferecida pela EACH-USP)',cr:'4+2',em:'Processo de tradução, estrutura de um compilador, análise léxica, análise sintática descendente e ascendente (gramáticas livres de contexto), análise semântica, ambientes de execução, geração e otimização de código.',
+ b:['K.C. Louden, Compiladores: princípios e práticas, Thomson, 2004.','A.V. Aho, R. Sethi, J.D. Ullman, Compilers: Principles, Techniques, and Tools, Addison-Wesley, 1986.'],
+ x:['P.B. Menezes, Linguagens Formais e Autômatos, 4ª ed., Sagra Luzzatto, 2001.','T. Kowaltowsky, Implementação de Linguagens de Programação, Guanabara Dois, 1983.','T. Parr, The Definitive ANTLR Reference, Pragmatic Bookshelf, 2007.'],
+ bn:'O IME não tem uma disciplina de compiladores na lista de eletivas do BCC. Esta é da EACH e consta no catálogo como eletiva de Computação. O Dragon Book (Aho et al.) aparece na edição de 1986.',
+ t:['Estrutura de um compilador','Análise léxica: expressões regulares e autômatos','Gramáticas livres de contexto','Análise sintática descendente (LL)','Análise sintática ascendente (LR)','Análise semântica e tabela de símbolos','Geração de código','Otimização de código','Projeto: compilador de uma linguagem pequena']},
+{c:'MAC0414',n:'Autômatos, Computabilidade e Complexidade',cr:'4+0',em:'Autômatos e máquinas de Turing, não-determinismo, expressões regulares, linguagens regulares, computabilidade, problemas indecidíveis, complexidade e NP-completude. Base teórica para compiladores.',
+ b:['H.R. Lewis, C.H. Papadimitriou, Elementos de Teoria da Computação, 2ª ed., Bookman, 2000.','M. Sipser, Introduction to the Theory of Computation, 3rd ed., Cengage, 2012.','J. Hefferon, Theory of Computation (download livre).|https://hefferon.net/computation/index.html'],x:[],
+ t:['Autômatos finitos determinísticos e não determinísticos','Expressões regulares e linguagens regulares','Gramáticas livres de contexto e autômatos de pilha','Máquinas de Turing','Indecidibilidade','P, NP e NP-completude']},
+{c:'MAC0316',n:'Conceitos Fundamentais de Linguagens de Programação (já na trilha)',cr:'4+0',em:'Já está no 4º semestre. Cobre implementação de paradigmas em um interpretador, que é a porta de entrada prática para compiladores. Com SICP e Kamin você escreve avaliadores antes de estudar geração de código.',b:[],x:[],bn:'Sem atividades novas aqui: use as do 4º semestre.',t:['Rever o interpretador do MAC0316 como base para o projeto de compilador']}
+]},
+{n:'Eletivas: visão computacional e IA',d:[
+{c:'MAC0417',n:'Visão e Processamento de Imagens',cr:'4+0',em:'Óptica, radiometria e modelos de cor, formação de imagens (amostragem e quantização), sensores, aplicações (OCR, reconhecimento de faces, imagens médicas, visão robótica) e processamento de imagens.',
+ b:['R.C. Gonzalez, R.E. Woods, Digital Image Processing, Addison-Wesley, 1992.','W.K. Pratt, Digital Image Processing, 2nd ed., Wiley, 1991.','R. Castleman, Digital Image Processing, Prentice Hall, 1995.','R.O. Duda, P.E. Hart, Pattern Classification and Scene Analysis, Wiley, 1973.','J. Serra, Image Analysis and Mathematical Morphology, Academic Press, 1982.','E.O. Brigham, The Fast Fourier Transform and its Applications, Prentice Hall, 1988.','J.C. Russ, Image Processing, CRC Press, 1995.'],x:[],
+ bn:'A bibliografia do Júpiter é dos anos 80 e 90, antes das redes convolucionais. Para a parte moderna, complete com o material da turma e com os livros de MAC0460 abaixo.',
+ t:['Formação de imagem, amostragem e quantização','Modelos de cor','Filtragem espacial e convolução','Fourier e filtragem em frequência','Morfologia matemática','Segmentação e extração de características','Classificação de padrões (Duda e Hart)','Projeto: detectar objetos ou bordas com OpenCV ou NumPy']},
+{c:'MAC0317',n:'Introdução ao Processamento de Sinais Digitais',cr:'4+0',em:'Representação digital de sinais, Fourier e Cosseno, compressão, filtros, convolução, janelamento, bancos de filtros e wavelets.',
+ b:['S.A. Broughton, K.M. Bryan, Discrete Fourier Analysis and Wavelets: Applications to Signal and Image Processing, Wiley, 2008.'],
+ x:['A.V. Oppenheim, R.W. Schafer, Discrete-Time Signal Processing, 2nd ed., 1999.','R.C. Gonzalez, R.E. Woods, Digital Image Processing, 3rd ed., 2007.','J.W. Woods, Multidimensional Signal, Image and Video Processing and Coding, 2006.','C.L. Byrne, Signal Processing: a Mathematical Approach, 2005.','R.N. Bracewell, Fourier Analysis and Imaging, Springer, 2004.','R.W. Hamming, Digital Filters, 3rd ed., Dover, 1997.'],
+ t:['Representação de sinais e DFT','Transformada do Cosseno e compressão','Filtros e convolução','Janelamento','Wavelets','Aplicar DFT e filtros em uma imagem']},
+{c:'MAC0460',n:'Introdução ao Aprendizado de Máquina',cr:'4+0',em:'Tipos de aprendizado, conceitos básicos, algoritmos, avaliação de modelos.',
+ b:['Abu-Mostafa et al., Learning from Data.|https://work.caltech.edu/lectures.html','T.M. Mitchell, Machine Learning, MIT Press e McGraw-Hill, 1997.|http://www.cs.cmu.edu/~tom/mlbook.html','M.J. Zaki, W. Meira Jr., Data Mining and Machine Learning, 2nd ed., Cambridge, 2020.|https://dataminingbook.info/book_html/'],
+ x:['Hastie, Tibshirani, Friedman, The Elements of Statistical Learning, 2009.|https://hastie.su.domains/ElemStatLearn/','M. Nielsen, Neural Networks and Deep Learning, 2015.|http://neuralnetworksanddeeplearning.com/','Duda, Hart, Stork, Pattern Classification, 2nd ed., Wiley, 2000.','C.M. Bishop, Pattern Recognition and Machine Learning, Springer, 2006.'],
+ t:['Aprendizado supervisionado e não supervisionado','Regressão linear e logística','Generalização, viés e variância','Regularização e validação cruzada','Redes neurais (Nielsen)','Projeto: classificar imagens (por exemplo MNIST) e avaliar']},
+{c:'MAC0420',n:'Introdução à Computação Gráfica',cr:'4+0',em:'Fundamentos de programação gráfica (shaders) e programação geométrica.',
+ b:['J.M. Gomes, L. Velho, Fundamentos da Computação Gráfica, IMPA, 2003.','C.H. Morimoto, Introdução à Computação Gráfica com WebGL, 2022.|https://panda.ime.usp.br/introcg/static/introcg/index.html','D.J. Eck, Introduction to Computer Graphics, 2021.|https://math.hws.edu/graphicsbook/'],
+ x:['E. Angel, OpenGL a Primer, 2008.','S. Guha, Computer Graphics Through OpenGL, CRC, 2019.','Hearn, Carithers, Baker, Computer Graphics with OpenGL, 2011.','Hughes et al., Computer Graphics: Principles and Practice, 3rd ed., 2013.','Marschner, Shirley, Fundamentals of Computer Graphics, CRC, 2016.'],
+ t:['Pipeline gráfico e shaders','Transformações geométricas','Iluminação e câmera','Texturas','Projeto: cena 3D interativa em WebGL']},
+{c:'MAC0425',n:'Inteligência Artificial',cr:'4+2',em:'Resolução de problemas, representação de conhecimento, planejamento, raciocínio probabilístico, decisão sob incerteza, aprendizado.',
+ b:['S. Russell, P. Norvig, Inteligência Artificial, 2ª ed., Prentice Hall, 2003.'],x:['S. Russell, P. Norvig, Inteligência Artificial, 3ª ed., Campus, 2013.','R. Sutton, Reinforcement Learning: An Introduction, 2nd ed., MIT Press, 2018.'],
+ t:['Busca e resolução de problemas','Representação de conhecimento','Raciocínio probabilístico','Decisão sob incerteza','Aprendizado por reforço (Sutton)','EP: agente de busca ou planejador']}
+]}];
+
+var K='usp-bcc-trilha-v1',st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function ref(r){var p=r.split('|');return '<li>'+(p[1]?'<a href="'+p[1]+'" target="_blank" rel="noopener">'+esc(p[0])+'</a>':esc(p[0]))+'</li>'}
+var root=document.getElementById('root'),nav=document.getElementById('nav'),h='';
+S.forEach(function(s,si){
+ nav.insertAdjacentHTML('beforeend','<a href="#s'+si+'">'+esc(s.n)+'</a>');
+ h+='<h2 id="s'+si+'">'+esc(s.n)+'</h2>';
+ s.d.forEach(function(d){
+  var link=/^[A-Z]{3}\d{4}$/.test(d.c)?' · <a href="'+J+d.c+'" target="_blank" rel="noopener">Júpiter Web</a>':'';
+  h+='<details class="c" data-c="'+d.c+d.n.length+'"><summary><span class="cod">'+esc(d.c)+'</span><span class="nm">'+esc(d.n)+'</span><span class="cr">'+d.cr+' créd.</span><span class="pg"></span></summary><div class="body">'
+   +'<h3>Ementa'+link+'</h3><p>'+esc(d.em)+'</p>'
+   +(d.b.length?'<h3>Bibliografia básica</h3><ul class="refs">'+d.b.map(ref).join('')+'</ul>':'')
+   +(d.x.length?'<h3>Bibliografia complementar</h3><ul class="refs">'+d.x.map(ref).join('')+'</ul>':'')
+   +(d.bn?'<p><i>'+esc(d.bn)+'</i></p>':'')
+   +'<h3>Atividades</h3>'+d.t.map(function(t,i){return '<label class="t"><input type="checkbox" data-k="'+d.c+d.n.length+'-'+i+'"><span>'+esc(t)+'</span></label>'}).join('')
+   +'</div></details>';
+ });
+});
+root.innerHTML=h;
+function upd(){
+ var all=root.querySelectorAll('input[type=checkbox]'),n=0;
+ all.forEach(function(i){if(i.checked)n++});
+ document.getElementById('barra').style.width=(all.length?n*100/all.length:0)+'%';
+ document.getElementById('stat').textContent=n+' de '+all.length+' tarefas ('+Math.round(all.length?n*100/all.length:0)+'%)';
+ root.querySelectorAll('details.c').forEach(function(d){
+  var a=d.querySelectorAll('input'),m=0;a.forEach(function(i){if(i.checked)m++});
+  d.querySelector('.pg').textContent=m+'/'+a.length;d.classList.toggle('done',m===a.length&&a.length>0);
+ });
+}
+root.querySelectorAll('input[type=checkbox]').forEach(function(i){
+ i.checked=!!st[i.dataset.k];
+ i.addEventListener('change',function(){if(i.checked)st[i.dataset.k]=1;else delete st[i.dataset.k];save();upd()});
+});
+document.getElementById('reset').onclick=function(){if(confirm('Zerar todo o progresso?')){st={};save();root.querySelectorAll('input').forEach(function(i){i.checked=false});upd()}};
+document.getElementById('tema').onclick=function(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('estudos-tema',t)}catch(e){}};
+upd();
+</script></body></html>
