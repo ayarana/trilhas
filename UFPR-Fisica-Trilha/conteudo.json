@@ -1,0 +1,892 @@
+{
+  "refs": {
+    "mec": {
+      "title": "MIT 8.01SC — Classical Mechanics",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+      "kind": "Curso aberto · EN"
+    },
+    "ondas": {
+      "title": "MIT 8.03SC — Vibrations and Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+      "kind": "Curso aberto · EN"
+    },
+    "em0": {
+      "title": "MIT 8.02 — Electricity and Magnetism",
+      "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/",
+      "kind": "Curso aberto · EN"
+    },
+    "c1": {
+      "title": "MIT 18.01SC — Single Variable Calculus",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "kind": "Curso aberto · EN"
+    },
+    "c2": {
+      "title": "MIT 18.02SC — Multivariable Calculus",
+      "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+      "kind": "Curso aberto · EN"
+    },
+    "edo": {
+      "title": "MIT 18.03SC — Differential Equations",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+      "kind": "Curso aberto · EN"
+    },
+    "al": {
+      "title": "MIT 18.06SC — Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+      "kind": "Curso aberto · EN"
+    },
+    "q1": {
+      "title": "MIT 8.04 — Quantum Physics I, Barton Zwiebach",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+      "kind": "Curso aberto · EN"
+    },
+    "q2": {
+      "title": "MIT 8.05 — Quantum Physics II",
+      "url": "https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/",
+      "kind": "Curso aberto · EN"
+    },
+    "em1": {
+      "title": "MIT 8.07 — Electromagnetism II",
+      "url": "https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/",
+      "kind": "Curso aberto · EN"
+    },
+    "estat": {
+      "title": "MIT 8.044 — Statistical Physics I",
+      "url": "https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/",
+      "kind": "Curso aberto · EN"
+    },
+    "lab": {
+      "title": "MIT Junior Lab — experimentos e roteiros",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/",
+      "kind": "Curso aberto · EN"
+    },
+    "labvid": {
+      "title": "MIT Junior Lab — vídeos e materiais",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/download/",
+      "kind": "Curso aberto · EN"
+    },
+    "py": {
+      "title": "Tutorial oficial de Python",
+      "url": "https://docs.python.org/pt-br/3/tutorial/",
+      "kind": "Documentação · PT"
+    },
+    "np": {
+      "title": "NumPy — guia para iniciantes",
+      "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+      "kind": "Documentação · EN"
+    },
+    "sp": {
+      "title": "SciPy — tutorial de integração",
+      "url": "https://docs.scipy.org/doc/scipy/tutorial/integrate.html",
+      "kind": "Documentação · EN"
+    },
+    "fit": {
+      "title": "SciPy — curve_fit",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.curve_fit.html",
+      "kind": "Documentação · EN"
+    },
+    "plot": {
+      "title": "Matplotlib — tutoriais",
+      "url": "https://matplotlib.org/stable/tutorials/index.html",
+      "kind": "Documentação · EN"
+    },
+    "newman": {
+      "title": "Mark Newman — Computational Physics, material do autor",
+      "url": "https://public.websites.umich.edu/~mejn/cp/",
+      "kind": "Livro e exercícios · EN"
+    },
+    "tongd": {
+      "title": "David Tong — Classical Dynamics",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/dynamics/",
+      "kind": "Notas de Cambridge · EN"
+    },
+    "tonge": {
+      "title": "David Tong — Electromagnetism",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/em/",
+      "kind": "Notas de Cambridge · EN"
+    },
+    "tongs": {
+      "title": "David Tong — Statistical Physics",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/statphys/",
+      "kind": "Notas de Cambridge · EN"
+    },
+    "feyn": {
+      "title": "Feynman Lectures on Physics — Caltech",
+      "url": "https://www.feynmanlectures.caltech.edu/",
+      "kind": "Livro aberto · EN"
+    },
+    "os1": {
+      "title": "OpenStax — University Physics, volume 1",
+      "url": "https://openstax.org/details/books/university-physics-volume-1",
+      "kind": "Livro aberto · EN"
+    },
+    "os2": {
+      "title": "OpenStax — University Physics, volume 2",
+      "url": "https://openstax.org/details/books/university-physics-volume-2",
+      "kind": "Livro aberto · EN"
+    },
+    "os3": {
+      "title": "OpenStax — University Physics, volume 3",
+      "url": "https://openstax.org/details/books/university-physics-volume-3",
+      "kind": "Livro aberto · EN"
+    },
+    "chem": {
+      "title": "OpenStax — Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "kind": "Livro aberto · EN"
+    },
+    "harv": {
+      "title": "Harvard — catálogo de demonstrações",
+      "url": "https://sciencedemonstrations.fas.harvard.edu/",
+      "kind": "Demonstrações · EN"
+    },
+    "hv": {
+      "title": "Harvard — canal oficial de vídeos",
+      "url": "https://www.youtube.com/channel/UC0AeRY_wcZgoY5LtsS8jv2A",
+      "kind": "Vídeos · EN"
+    },
+    "h1": {
+      "title": "Harvard — conservação de momento e energia",
+      "url": "https://sciencedemonstrations.fas.harvard.edu/conservation-linear-momentum-and-energy",
+      "kind": "Roteiros de demonstrações · EN"
+    },
+    "h2": {
+      "title": "Harvard — oscilações acopladas e ressonância",
+      "url": "https://sciencedemonstrations.fas.harvard.edu/coupled-oscillations-and-resonance",
+      "kind": "Roteiros de demonstrações · EN"
+    },
+    "h3": {
+      "title": "Harvard — indução e lei de Faraday",
+      "url": "https://sciencedemonstrations.fas.harvard.edu/induction-and-faradays-law",
+      "kind": "Roteiros de demonstrações · EN"
+    },
+    "h4": {
+      "title": "Harvard — interferência e difração",
+      "url": "https://sciencedemonstrations.fas.harvard.edu/interference-and-diffraction",
+      "kind": "Roteiros de demonstrações · EN"
+    },
+    "osp": {
+      "title": "Open Source Physics — Tracker e modelos",
+      "url": "https://www.compadre.org/osp/",
+      "kind": "Ferramentas e dados · EN"
+    },
+    "gum": {
+      "title": "BIPM/JCGM — guias de incerteza de medição",
+      "url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+      "kind": "Norma e guias · EN"
+    },
+    "nist": {
+      "title": "NIST — Atomic Spectra Database",
+      "url": "https://physics.nist.gov/PhysRefData/ASD/lines_form.html",
+      "kind": "Dados oficiais · EN"
+    },
+    "aps": {
+      "title": "APS — ética em pesquisa",
+      "url": "https://www.aps.org/about/governance/policies",
+      "kind": "Políticas profissionais · EN"
+    },
+    "lorenz": {
+      "title": "Lorenz (1963) — Deterministic Nonperiodic Flow",
+      "url": "https://doi.org/10.1175/1520-0469(1963)020%3C0130:DNF%3E2.0.CO;2",
+      "kind": "Artigo primário · EN"
+    },
+    "epr": {
+      "title": "Einstein, Podolsky e Rosen (1935)",
+      "url": "https://doi.org/10.1103/PhysRev.47.777",
+      "kind": "Artigo primário · EN"
+    },
+    "bell": {
+      "title": "Bell (1964) — On the Einstein Podolsky Rosen paradox",
+      "url": "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195",
+      "kind": "Artigo primário · EN"
+    },
+    "ruth": {
+      "title": "Rutherford (1911) — espalhamento e estrutura atômica",
+      "url": "https://doi.org/10.1080/14786440508637080",
+      "kind": "Artigo primário · EN"
+    },
+    "bohr": {
+      "title": "Bohr (1913) — On the Constitution of Atoms and Molecules",
+      "url": "https://doi.org/10.1080/14786441308634955",
+      "kind": "Artigo primário · EN"
+    },
+    "einstein": {
+      "title": "Einstein (1905) — movimento browniano",
+      "url": "https://doi.org/10.1002/andp.19053220806",
+      "kind": "Artigo primário · DE"
+    },
+    "fichas": {
+      "title": "UFPR — página com ementas e documentos da versão 2025",
+      "url": "https://fisica.ufpr.br/grad/bacharelado_2025.html",
+      "kind": "Fonte oficial · PT"
+    },
+    "matriz": {
+      "title": "UFPR — matriz curricular 2025",
+      "url": "https://fisica.ufpr.br/grad/Matriz_curricular_bacharelado_2025.pdf",
+      "kind": "Fonte oficial · PT"
+    },
+    "ppc": {
+      "title": "UFPR — projeto pedagógico 2025",
+      "url": "https://fisica.ufpr.br/grad/PPC_bacharelado_2025.pdf",
+      "kind": "Fonte oficial · PT"
+    },
+    "res": {
+      "title": "UFPR — Resolução 14/24-CEPE",
+      "url": "https://fisica.ufpr.br/grad/res_CEPE_14_24_bacharelado_2025.pdf",
+      "kind": "Fonte oficial · PT"
+    },
+    "ementas": {
+      "title": "UFPR — ementas e bibliografias 2025",
+      "url": "https://fisica.ufpr.br/grad/ementas_bacharelado_2025.pdf",
+      "kind": "Fonte oficial · PT"
+    },
+    "labtalk": {
+      "title": "MIT — vídeos de resultados experimentais, Rutherford, pinça óptica e linha de 21 cm",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/student-presentations/",
+      "kind": "Apresentações em vídeo · EN"
+    },
+    "latex": {
+      "title": "Overleaf — aprenda LaTeX",
+      "url": "https://www.overleaf.com/learn",
+      "kind": "Documentação · EN"
+    },
+    "jupyter": {
+      "title": "Jupyter — documentação",
+      "url": "https://docs.jupyter.org/en/latest/",
+      "kind": "Documentação · EN"
+    },
+    "sympy": {
+      "title": "SymPy — tutorial",
+      "url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/index.html",
+      "kind": "Documentação · EN"
+    },
+    "lattes": {
+      "title": "CNPq — Plataforma Lattes",
+      "url": "https://lattes.cnpq.br/",
+      "kind": "Plataforma oficial · PT"
+    }
+  },
+  "courses": [
+    {
+      "s": 1,
+      "c": "CF2401",
+      "n": "Física Geral 1",
+      "h": 60,
+      "pre": "Matemática escolar e Cálculo I em paralelo",
+      "topics": "Vetores e cinemática; leis de Newton; trabalho e energia; momento linear; rotações e gravitação.",
+      "refs": [
+        "mec",
+        "os1",
+        "ementas"
+      ],
+      "book": "Nussenzveig, Curso de Física Básica, vol. 1. Estudar os capítulos correspondentes a mecânica.",
+      "task": "Resolver 30 problemas, incluindo colisões, rolamento e gravitação. Entregar uma prova de 6 problemas sem consultar soluções.",
+      "extra": ""
+    },
+    {
+      "s": 1,
+      "c": "CF2405",
+      "n": "Física Geral Experimental 1",
+      "h": 60,
+      "pre": "Em paralelo com CF2401",
+      "topics": "Medidas, algarismos significativos, incertezas, gráficos e modelos de mecânica. Adaptação por observação.",
+      "refs": [
+        "mec",
+        "h1",
+        "hv",
+        "gum",
+        "osp",
+        "ementas"
+      ],
+      "book": "John R. Taylor, An Introduction to Error Analysis, capítulos sobre propagação de incertezas e mínimos quadrados.",
+      "task": "Assistir às demonstrações de colisões e conservação de energia do MIT 8.01SC. Analisar um vídeo público com escala e taxa de quadros conhecidas, ou dados de exemplo do Tracker. Ajustar x(t), examinar resíduos e escrever relatório de 4 páginas.",
+      "extra": "Sem escala conhecida, trabalhar em pixels e não alegar medir g em unidades SI. Separar dados observados de dados simulados."
+    },
+    {
+      "s": 1,
+      "c": "CF2410",
+      "n": "Instrumentação Computacional em Física",
+      "h": 30,
+      "pre": "Nenhum pré-requisito formal indicado na matriz",
+      "topics": "Ferramentas de escritório e nuvem, escrita científica em LaTeX, currículo Lattes, recursos educacionais, Jupyter, gráficos e cálculo simbólico.",
+      "refs": [
+        "jupyter",
+        "latex",
+        "sympy",
+        "lattes",
+        "plot",
+        "ementas"
+      ],
+      "book": "Newman, Computational Physics, capítulos introdutórios de programação e gráficos.",
+      "task": "Preparar uma planilha com unidades, um relatório em LaTeX e slides do mesmo resultado. Organizar arquivos com cópia de segurança. Explorar o Lattes e documentar sua finalidade. Criar notebook com gráfico e uma derivada simbólica.",
+      "extra": ""
+    },
+    {
+      "s": 1,
+      "c": "CI183",
+      "n": "Programação de Computadores",
+      "h": 60,
+      "pre": "Nenhum pré-requisito formal indicado",
+      "topics": "Tipos, controle de fluxo, funções, vetores, arquivos e algoritmos. Python é a linguagem escolhida para a adaptação.",
+      "refs": [
+        "py",
+        "np",
+        "ementas"
+      ],
+      "book": "Allen Downey, Think Python, como alternativa didática ao tutorial oficial.",
+      "task": "Implementar sem copiar soluções um conversor de unidades, uma soma de série, busca de raízes por bissecção e leitura de um arquivo. Usar funções e casos de teste com valores conhecidos.",
+      "extra": ""
+    },
+    {
+      "s": 1,
+      "c": "CM201",
+      "n": "Cálculo Diferencial e Integral I",
+      "h": 60,
+      "pre": "Álgebra, funções e trigonometria",
+      "topics": "Funções, cálculo diferencial e integral em uma variável e introdução a séries.",
+      "refs": [
+        "c1",
+        "ementas"
+      ],
+      "book": "Guidorizzi, Um Curso de Cálculo, vol. 1, ou Stewart, Cálculo, vol. 1. Escolher um livro principal.",
+      "task": "Completar as cinco unidades do 18.01SC. Resolver 40 exercícios de derivação, integração e séries, e duas provas publicadas antes de consultar a correção.",
+      "extra": ""
+    },
+    {
+      "s": 2,
+      "c": "CF2402",
+      "n": "Física Geral 2",
+      "h": 60,
+      "pre": "CF2401",
+      "topics": "Gravitação e equilíbrio de corpos, elasticidade, fluidos, oscilações, ondas e fenômenos térmicos.",
+      "refs": [
+        "os1",
+        "os2",
+        "ondas",
+        "ementas"
+      ],
+      "book": "Nussenzveig, Curso de Física Básica, vol. 2.",
+      "task": "Resolver 30 problemas sobre continuidade, Bernoulli, oscilador, ondas e primeira lei. Comparar soluções exatas e aproximação de pequenas oscilações.",
+      "extra": ""
+    },
+    {
+      "s": 2,
+      "c": "CF2406",
+      "n": "Física Geral Experimental 2",
+      "h": 60,
+      "pre": "CF2405",
+      "topics": "Oscilações, ondas, fluidos e termologia por demonstrações e dados.",
+      "refs": [
+        "h2",
+        "hv",
+        "ondas",
+        "gum",
+        "ementas"
+      ],
+      "book": "Taylor, An Introduction to Error Analysis, distribuições, regressão e erros sistemáticos.",
+      "task": "Assistir a exemplos de osciladores acoplados e ressonância no 8.03SC. Estimar frequências de um sinal disponibilizado ou simulado, ajustar amortecimento e comparar com a largura da ressonância. Produzir dois relatórios.",
+      "extra": "O catálogo Harvard descreve as montagens. O canal oficial e as aulas do MIT fornecem exemplos em vídeo. Não se exige realizar nenhuma montagem."
+    },
+    {
+      "s": 2,
+      "c": "CI184",
+      "n": "Métodos Numéricos",
+      "h": 60,
+      "pre": "Recomendado CI183 e CM201",
+      "topics": "Erros de ponto flutuante, raízes, sistemas lineares, interpolação, quadratura e EDOs.",
+      "refs": [
+        "newman",
+        "np",
+        "sp",
+        "ementas"
+      ],
+      "book": "Burden e Faires, Análise Numérica, capítulos sobre os métodos listados.",
+      "task": "Implementar bissecção, Newton, eliminação de Gauss, trapézios, Simpson e Runge–Kutta. Comparar erro e convergência com SciPy usando funções com resposta analítica.",
+      "extra": ""
+    },
+    {
+      "s": 2,
+      "c": "CM005",
+      "n": "Álgebra Linear",
+      "h": 60,
+      "pre": "Vetores e sistemas lineares elementares",
+      "topics": "Espaços vetoriais, bases, transformações, produto interno, autovalores e diagonalização.",
+      "refs": [
+        "al",
+        "ementas"
+      ],
+      "book": "Gilbert Strang, Introduction to Linear Algebra.",
+      "task": "Completar o 18.06SC, com listas e provas. Diagonalizar uma matriz simétrica à mão e usar seus modos normais em um sistema de duas massas.",
+      "extra": ""
+    },
+    {
+      "s": 2,
+      "c": "CM202",
+      "n": "Cálculo Diferencial e Integral II",
+      "h": 60,
+      "pre": "CM201",
+      "topics": "Geometria de Rⁿ, diferenciação multivariável e primeiros modelos com EDOs.",
+      "refs": [
+        "c2",
+        "edo",
+        "ementas"
+      ],
+      "book": "Guidorizzi, volumes 2 e 3. Stewart, volume 2, como alternativa.",
+      "task": "Estudar Vectors and Matrices e Partial Derivatives do 18.02SC. Resolver 30 problemas de limites, derivadas parciais, regra da cadeia e extremos. Completar as primeiras EDOs separáveis e lineares do 18.03SC.",
+      "extra": ""
+    },
+    {
+      "s": 3,
+      "c": "CF2403",
+      "n": "Física Geral 3",
+      "h": 60,
+      "pre": "CF2401 e CM202",
+      "topics": "Campos elétricos e magnéticos, circuitos DC e AC, indução e materiais.",
+      "refs": [
+        "em0",
+        "os2",
+        "ementas"
+      ],
+      "book": "Nussenzveig, Curso de Física Básica, vol. 3, partes de eletrostática e circuitos.",
+      "task": "Resolver 35 problemas de eletrostática, circuitos, Biot–Savart, Ampère, Faraday e RLC. Cobrir o 8.02 e os capítulos correspondentes de OpenStax volume 2.",
+      "extra": ""
+    },
+    {
+      "s": 3,
+      "c": "CF2407",
+      "n": "Física Geral Experimental 3",
+      "h": 60,
+      "pre": "CF2406",
+      "topics": "Instrumentos elétricos, circuitos, campos e análise de medidas por vídeos e dados.",
+      "refs": [
+        "em0",
+        "hv",
+        "fit",
+        "ementas"
+      ],
+      "book": "Taylor, análise de incerteza. Consultar capítulos elétricos de Nussenzveig, vol. 3.",
+      "task": "Assistir às demonstrações de circuitos e capacitores de 8.02. Reconstruir o esquema e prever leituras. Ajustar uma curva de descarga RC fornecida ou simulada e avaliar a incerteza de RC. Entregar dois relatórios.",
+      "extra": "Os dados sintéticos devem incluir a semente aleatória e ser identificados como simulação."
+    },
+    {
+      "s": 3,
+      "c": "CF2409",
+      "n": "Análise Vetorial em Física",
+      "h": 60,
+      "pre": "CM202",
+      "topics": "Campos, gradiente, divergente, rotacional, integrais de linha e superfície, Green, Gauss e Stokes.",
+      "refs": [
+        "c2",
+        "tonge",
+        "ementas"
+      ],
+      "book": "Boas, Mathematical Methods in the Physical Sciences, capítulo de análise vetorial.",
+      "task": "Resolver 25 problemas. Verificar Gauss e Stokes calculando os dois lados em três geometrias. Explicar orientação, singularidades e domínio de validade.",
+      "extra": ""
+    },
+    {
+      "s": 3,
+      "c": "CM043",
+      "n": "Cálculo III",
+      "h": 60,
+      "pre": "CM202",
+      "topics": "Convergência de séries, soluções de EDOs e transformação de Laplace.",
+      "refs": [
+        "edo",
+        "c1",
+        "ementas"
+      ],
+      "book": "Boyce e DiPrima, Equações Diferenciais Elementares e Problemas de Valores de Contorno. Guidorizzi, vol. 4, para séries.",
+      "task": "Completar 18.03SC, retomando séries em 18.01SC. Resolver 35 problemas, incluindo soluções por séries, Laplace, ressonância e sistemas. Verificar condições iniciais.",
+      "extra": ""
+    },
+    {
+      "s": 3,
+      "c": "CQ090",
+      "n": "Introdução à Química I",
+      "h": 30,
+      "pre": "Nenhum pré-requisito formal indicado",
+      "topics": "Átomos, periodicidade, ligação química, estequiometria e estrutura molecular.",
+      "refs": [
+        "chem",
+        "ementas"
+      ],
+      "book": "Atkins e Jones, Princípios de Química, capítulos de estrutura e ligações.",
+      "task": "Ler Chemistry 2e sobre composição, estrutura eletrônica e ligações. Resolver 20 problemas e relacionar orbitais com a tabela periódica.",
+      "extra": ""
+    },
+    {
+      "s": 3,
+      "c": "CQ091",
+      "n": "Introdução à Química II",
+      "h": 30,
+      "pre": "Recomendado CQ090",
+      "topics": "Soluções, equilíbrio, ácido–base, termodinâmica química, cinética e eletroquímica.",
+      "refs": [
+        "chem",
+        "ementas"
+      ],
+      "book": "Atkins e Jones, capítulos de equilíbrio, cinética e eletroquímica.",
+      "task": "Resolver 20 problemas de equilíbrio e energia livre. Construir um gráfico de concentração versus tempo para duas ordens de reação.",
+      "extra": ""
+    },
+    {
+      "s": 4,
+      "c": "CF2404",
+      "n": "Física Geral 4",
+      "h": 60,
+      "pre": "CF2403",
+      "topics": "Luz e ondas eletromagnéticas, óptica de raios e ondulatória, introdução relativística e quântica, matéria e universo.",
+      "refs": [
+        "os3",
+        "ondas",
+        "em0",
+        "ementas"
+      ],
+      "book": "Nussenzveig, vol. 3, magnetismo e indução, e vol. 4, óptica.",
+      "task": "Resolver 30 problemas, incluindo imagens por lentes, interferência, difração, relatividade e fotoelétrico. Produzir um mapa conceitual ligando modelos atômicos, sólidos, núcleos e partículas.",
+      "extra": ""
+    },
+    {
+      "s": 4,
+      "c": "CF2408",
+      "n": "Física Geral Experimental 4",
+      "h": 60,
+      "pre": "CF2407",
+      "topics": "Observação de fenômenos ópticos, formação de imagens, polarização, interferência e espectroscopia.",
+      "refs": [
+        "h3",
+        "h4",
+        "hv",
+        "em0",
+        "ondas",
+        "ementas"
+      ],
+      "book": "Hecht, Optics, seções de interferência, difração e polarização.",
+      "task": "Assistir às demonstrações ópticas do 8.03SC. Usar o catálogo Harvard e o canal oficial para exemplos de lentes e difração. Entregar três estudos de caso sobre formação de imagem, difração e espectros, com previsão, desenho da montagem e limitações dos dados.",
+      "extra": "Registrar quais aspectos o vídeo não permite medir, como calibração, alinhamento e resposta temporal do detector."
+    },
+    {
+      "s": 4,
+      "c": "CF2411",
+      "n": "Física Moderna",
+      "h": 60,
+      "pre": "CM043 e CF2403",
+      "topics": "Relatividade restrita, radiação térmica, fótons, dualidade e modelos atômicos.",
+      "refs": [
+        "os3",
+        "q1",
+        "bohr",
+        "ementas"
+      ],
+      "book": "Eisberg e Resnick, Física Quântica, capítulos iniciais.",
+      "task": "Derivar as relações de energia e momento relativísticos. Resolver problemas de fotoelétrico, Compton e Bohr. Ler a introdução e as hipóteses do artigo de Bohr como aprofundamento histórico.",
+      "extra": ""
+    },
+    {
+      "s": 4,
+      "c": "CF2413",
+      "n": "Mecânica Clássica 1",
+      "h": 60,
+      "pre": "CF2402 e CM043",
+      "topics": "Movimento em uma e três dimensões, oscilações, forças centrais e referenciais não inerciais.",
+      "refs": [
+        "tongd",
+        "mec",
+        "ementas"
+      ],
+      "book": "John R. Taylor, Classical Mechanics, partes de mecânica newtoniana, oscilações, forças centrais e referenciais.",
+      "task": "Resolver 25 problemas de nível intermediário. Derivar o potencial efetivo e a órbita de Kepler. Integrar numericamente uma órbita e examinar conservação de energia.",
+      "extra": ""
+    },
+    {
+      "s": 4,
+      "c": "CM044",
+      "n": "Cálculo IV",
+      "h": 60,
+      "pre": "CM043",
+      "topics": "Primeiro contato com análise complexa, representação de Fourier e problemas de EDPs.",
+      "refs": [
+        "edo",
+        "fichas",
+        "ementas"
+      ],
+      "book": "Ávila, Variáveis Complexas e Aplicações, ou Churchill e Brown. Complementar com Iório, EDP, ou Figueiredo, Análise de Fourier e Equações Diferenciais Parciais.",
+      "task": "Estudar funções analíticas e Cauchy–Riemann no livro escolhido. Resolver 30 problemas de Fourier e separação de variáveis para calor, onda e Laplace. As aulas do 18.03SC apoiam Fourier, mas o livro é necessário para complexas e EDPs.",
+      "extra": "Retomar as integrais múltiplas do 18.02SC junto de Análise Vetorial em Física, antes de problemas em três dimensões."
+    },
+    {
+      "s": 5,
+      "c": "CF2412",
+      "n": "Estrutura da Matéria",
+      "h": 60,
+      "pre": "CF2411",
+      "topics": "Átomos multieletrônicos, moléculas, sólidos, núcleos e partículas.",
+      "refs": [
+        "os3",
+        "nist",
+        "ruth",
+        "ementas"
+      ],
+      "book": "Eisberg e Resnick, capítulos de átomos, moléculas, sólidos e física nuclear.",
+      "task": "Resolver 25 problemas. Interpretar um espectro do NIST, explicar bandas em sólidos e construir um quadro de energias características atômicas e nucleares.",
+      "extra": ""
+    },
+    {
+      "s": 5,
+      "c": "CF2414",
+      "n": "Mecânica Clássica 2",
+      "h": 60,
+      "pre": "CF2413",
+      "topics": "Mecânica analítica de Lagrange e Hamilton, transformações canônicas e Hamilton–Jacobi.",
+      "refs": [
+        "tongd",
+        "ementas"
+      ],
+      "book": "Nivaldo Lemos, Mecânica Analítica, é o eixo em português. Tong e Taylor apoiam os fundamentos. Goldstein aprofunda Hamilton–Jacobi.",
+      "task": "Resolver 30 problemas de Euler–Lagrange e Hamilton, incluindo vínculos, coordenadas cíclicas, uma transformação canônica e separação de Hamilton–Jacobi. Derivar conservação de energia e discutir quando ela falha.",
+      "extra": ""
+    },
+    {
+      "s": 5,
+      "c": "CF2415",
+      "n": "Métodos de Física Teórica 1",
+      "h": 60,
+      "pre": "CM044",
+      "topics": "Aprofundar integração complexa e resolver problemas de EDPs em diferentes geometrias.",
+      "refs": [
+        "edo",
+        "feyn",
+        "ementas"
+      ],
+      "book": "Butkov, Física Matemática, partes de análise complexa e EDPs. Arfken, Weber e Harris, para funções especiais e exemplos.",
+      "task": "Resolver 30 problemas de contornos e resíduos, Fourier, Sturm–Liouville, Legendre e Bessel. Resolver calor, onda e Laplace com condições de contorno. O 18.03SC apoia Fourier, mas exige complemento pelo livro.",
+      "extra": ""
+    },
+    {
+      "s": 5,
+      "c": "CF2417",
+      "n": "Eletromagnetismo 1",
+      "h": 60,
+      "pre": "CF2404 e CM043",
+      "topics": "Campos em meios materiais, energia, indução e fechamento das equações de Maxwell.",
+      "refs": [
+        "tonge",
+        "em1",
+        "ementas"
+      ],
+      "book": "Griffiths, Introduction to Electrodynamics, capítulos 1–7. Reitz, Milford e Christy como alternativa.",
+      "task": "Resolver 30 problemas de eletrostática, magnetostática e indução. Cobrir imagens, multipolos, dielétricos e potencial vetor. Derivar as formas integral e diferencial de Maxwell.",
+      "extra": ""
+    },
+    {
+      "s": 6,
+      "c": "CF2416",
+      "n": "Métodos de Física Teórica 2",
+      "h": 60,
+      "pre": "CF2415",
+      "topics": "Fontes pontuais, propagadores, equações integrais e métodos variacionais.",
+      "refs": [
+        "edo",
+        "ementas"
+      ],
+      "book": "Butkov, Física Matemática, seções de delta, Green, equações integrais e variações. Barton, Elements of Green’s Functions and Propagation, como complemento.",
+      "task": "Resolver 25 problemas. Construir uma função de Green em 1D, formular uma equação integral e resolver uma aproximação variacional. Explicar o sentido distribucional de delta. Usar o livro para os tópicos além de 18.03SC.",
+      "extra": ""
+    },
+    {
+      "s": 6,
+      "c": "CF2418",
+      "n": "Eletromagnetismo 2",
+      "h": 60,
+      "pre": "CF2417",
+      "topics": "Maxwell, conservação, ondas em meios, potenciais retardados, radiação e relatividade.",
+      "refs": [
+        "tonge",
+        "em1",
+        "ementas"
+      ],
+      "book": "Griffiths, Introduction to Electrodynamics, capítulos 7–12 na organização usual.",
+      "task": "Resolver 30 problemas. Derivar Poynting, condições de contorno de ondas e potência de dipolo. Discutir as aproximações usadas na zona de radiação.",
+      "extra": ""
+    },
+    {
+      "s": 6,
+      "c": "CF2426",
+      "n": "Laboratório de Física Moderna",
+      "h": 60,
+      "pre": "CF2412",
+      "topics": "Bases experimentais da física quântica e nuclear, instrumentação e inferência.",
+      "refs": [
+        "labtalk",
+        "lab",
+        "labvid",
+        "nist",
+        "gum",
+        "ementas"
+      ],
+      "book": "Melissinos e Napolitano, Experiments in Modern Physics, para consulta, e roteiros do Junior Lab.",
+      "task": "Assistir às apresentações de Rutherford e da medida de Boltzmann por pinça óptica no Junior Lab. Reconstruir a pergunta, montagem e análise de cada estudo. Estudar fotoelétrico, Franck–Hertz e hidrogênio nos roteiros. Ajustar dados espectrais NIST e produzir três relatórios com hipóteses, unidades e incertezas.",
+      "extra": "Nem todo experimento do Junior Lab tem vídeo completo. Os roteiros descrevem a montagem e os vídeos disponíveis mostram procedimentos e resultados. Não atribuir dados de catálogo a uma medição própria."
+    },
+    {
+      "s": 7,
+      "c": "CF2419",
+      "n": "Termodinâmica",
+      "h": 60,
+      "pre": "CF2402 e CM202",
+      "topics": "Leis da termodinâmica, entropia, relações fundamentais, potenciais, Maxwell e equilíbrio de fases.",
+      "refs": [
+        "tongs",
+        "estat",
+        "ementas"
+      ],
+      "book": "H. B. Callen, Thermodynamics and an Introduction to Thermostatistics, parte de termodinâmica. Schroeder, An Introduction to Thermal Physics, como entrada.",
+      "task": "Resolver 30 problemas e derivar relações de Maxwell, resposta térmica e Clausius–Clapeyron. Comparar processos reversíveis e irreversíveis em um ciclo.",
+      "extra": ""
+    },
+    {
+      "s": 7,
+      "c": "CF2421",
+      "n": "Mecânica Quântica 1",
+      "h": 60,
+      "pre": "CF2412; recomendados CM005 e CF2415",
+      "topics": "Postulados, função de onda, operadores, Schrödinger, potenciais 1D, oscilador e momento angular.",
+      "refs": [
+        "q1",
+        "ementas"
+      ],
+      "book": "Griffiths e Schroeter, Introduction to Quantum Mechanics, capítulos iniciais.",
+      "task": "Completar 8.04 com listas. Resolver 30 problemas, incluindo normalização, tunelamento, oscilador, comutadores e hidrogênio. Fazer uma prova publicada antes de consultar a solução.",
+      "extra": ""
+    },
+    {
+      "s": 7,
+      "c": "CF2423",
+      "n": "Trabalho de Conclusão de Curso 1",
+      "h": 60,
+      "pre": "CF2404; recomendado concluir o núcleo intermediário",
+      "topics": "Pergunta de pesquisa, revisão bibliográfica, método, reprodução e planejamento.",
+      "refs": [
+        "labvid",
+        "aps",
+        "ementas"
+      ],
+      "book": "Booth, Colomb e Williams, The Craft of Research, como apoio à formulação da pergunta.",
+      "task": "Escolher uma pergunta delimitada. Reunir 10 referências acadêmicas, incluindo ao menos 3 artigos primários. Escrever projeto de 6–10 páginas com revisão, método, cronograma e critérios de verificação.",
+      "extra": "Sugestões viáveis em casa incluem convergência de integradores orbitais, espectro 1D por diferenças finitas e comparação de ajustes espectrais. O trabalho é uma adaptação autônoma, sem orientação ou avaliação institucional."
+    },
+    {
+      "s": 8,
+      "c": "CF2420",
+      "n": "Mecânica Estatística",
+      "h": 60,
+      "pre": "CF2419; recomendada CF2421",
+      "topics": "Probabilidade, ensembles, função de partição, gases clássicos e quânticos, flutuações e transições.",
+      "refs": [
+        "tongs",
+        "estat",
+        "ementas"
+      ],
+      "book": "Reif, Fundamentals of Statistical and Thermal Physics, ou Schroeder, An Introduction to Thermal Physics.",
+      "task": "Resolver 30 problemas de ensembles, Maxwell–Boltzmann, Bose–Einstein e Fermi–Dirac. Calcular energia e capacidade térmica de um sistema de dois níveis. Simular caminhada aleatória.",
+      "extra": ""
+    },
+    {
+      "s": 8,
+      "c": "CF2422",
+      "n": "Mecânica Quântica 2",
+      "h": 60,
+      "pre": "CF2421",
+      "topics": "Formalismo de estados, spin, composição de momentos angulares, perturbações, variacional e espalhamento.",
+      "refs": [
+        "q2",
+        "epr",
+        "bell",
+        "ementas"
+      ],
+      "book": "Griffiths e Schroeter, capítulos de métodos de aproximação e espalhamento. Sakurai como aprofundamento.",
+      "task": "Resolver 30 problemas, incluindo spin 1/2, adição de momento angular, Zeeman e perturbação dependente do tempo. Ler EPR e Bell após dominar produtos tensoriais, escrevendo quais hipóteses cada argumento exige.",
+      "extra": ""
+    },
+    {
+      "s": 8,
+      "c": "CF2424",
+      "n": "Trabalho de Conclusão de Curso 2",
+      "h": 60,
+      "pre": "Continuação de CF2423 na trilha",
+      "topics": "Execução, resultados, reprodutibilidade, escrita e apresentação.",
+      "refs": [
+        "aps",
+        "labvid",
+        "ementas"
+      ],
+      "book": "Artigos e livros definidos pelo projeto iniciado em CF2423.",
+      "task": "Entregar monografia de 20–35 páginas, código e dados com origem e licença, instruções de reprodução e apresentação gravada de 15 minutos. Confrontar resultados com solução analítica ou artigo e registrar limitações.",
+      "extra": "A extensão de páginas e a apresentação são critérios desta adaptação. Não são exigências atribuídas à UFPR."
+    },
+    {
+      "s": 0,
+      "c": "BASE",
+      "n": "Preparação e diagnóstico",
+      "h": 0,
+      "pre": "Antes do primeiro período, se necessário",
+      "topics": "Álgebra, funções, trigonometria, vetores, notação científica, unidades e leitura técnica em inglês.",
+      "refs": [
+        "c1",
+        "os1"
+      ],
+      "book": "Boulos e Camargo, Geometria Analítica, para vetores e coordenadas.",
+      "task": "Resolver 20 questões de funções e trigonometria, converter unidades e decompor vetores. Se houver dificuldade, revisar antes de iniciar cálculo. Ler uma página técnica em inglês com glossário próprio.",
+      "extra": ""
+    },
+    {
+      "s": 9,
+      "c": "CF2476",
+      "n": "Métodos de Física Computacional 1 — optativa escolhida",
+      "h": 60,
+      "pre": "CF2401 e CM043; recomendado CI184",
+      "topics": "Percurso sugerido para preencher parte das 180 h optativas, sujeito à lista oficial.",
+      "refs": [
+        "newman",
+        "sp",
+        "lorenz"
+      ],
+      "book": "Newman, Computational Physics, capítulos sobre EDOs e métodos estocásticos.",
+      "task": "Simular órbitas, osciladores não lineares e um processo estocástico. Quantificar convergência. Ler Lorenz depois de estudar sistemas de EDOs.",
+      "extra": "Optativa oficial de 60 h. O plano de projetos e os materiais são adaptações. Simulação em Física, CF1829, é outra opção oficial de 30 h."
+    },
+    {
+      "s": 9,
+      "c": "CF1809",
+      "n": "História da Física A — optativa escolhida",
+      "h": 60,
+      "pre": "Física Moderna",
+      "topics": "História dos modelos físicos, contexto experimental e leitura de fontes primárias.",
+      "refs": [
+        "ruth",
+        "bohr",
+        "einstein",
+        "feyn"
+      ],
+      "book": "Abraham Pais, Subtle Is the Lord, e Helge Kragh, Quantum Generations, como apoio histórico.",
+      "task": "Comparar Rutherford e Bohr e reconstruir os problemas experimentais a que respondiam. Escrever ensaio de 8 páginas com fontes primárias e historiografia.",
+      "extra": "Optativa oficial de 60 h. Complementar o estudo de física moderna com astronomia antiga, revolução científica, epistemologia e participação de mulheres na ciência."
+    },
+    {
+      "s": 9,
+      "c": "CF2468",
+      "n": "Física do Estado Sólido — optativa escolhida",
+      "h": 60,
+      "pre": "CF2412; recomendadas CF2420 e CF2421",
+      "topics": "Cristais, rede recíproca, difração, fônons, elétrons e bandas.",
+      "refs": [
+        "feyn",
+        "nist"
+      ],
+      "book": "Charles Kittel, Introduction to Solid State Physics, capítulos de estrutura cristalina, vibrações e elétrons.",
+      "task": "Resolver 20 problemas de redes e bandas. Calcular uma dispersão de cadeia monoatômica e explicar condutores, isolantes e semicondutores.",
+      "extra": "Optativa oficial de 60 h. Esta é uma das três escolhas sugeridas para as 180 h exigidas."
+    }
+  ]
+}
